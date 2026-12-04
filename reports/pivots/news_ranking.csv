@@ -1,12 +1,12 @@
 rank,site,domain,times_first,times_top3,events_reported,median_minutes_behind_first
-1,ผู้จัดการออนไลน์,mgronline.com,4,7,8,4
+1,ผู้จัดการออนไลน์,mgronline.com,4,8,9,8
 2,Thai PBS,thaipbs.or.th,2,6,8,7
-3,ฐานเศรษฐกิจ,thansettakij.com,2,4,9,59
+3,ฐานเศรษฐกิจ,thansettakij.com,2,4,10,41
 4,Sanook,sanook.com,2,3,10,91
 5,News.in.th,news.in.th,1,4,5,342
-6,Unisba Media,media.unisba.ac.id,1,3,3,137
-7,ช่อง 7,ch7.com,1,3,6,591
-8,กรุงเทพธุรกิจ,bangkokbiznews.com,1,2,7,118
+6,กรุงเทพธุรกิจ,bangkokbiznews.com,1,3,8,110
+7,Unisba Media,media.unisba.ac.id,1,3,3,137
+8,ช่อง 7,ch7.com,1,3,6,591
 9,TOP NEWS,topnews.co.th,1,2,4,152
 10,Car2Day,car2day.com,1,1,1,0
 11,Share2Trade,share2trade.com,1,1,1,0
@@ -18,36 +18,36 @@ rank,site,domain,times_first,times_top3,events_reported,median_minutes_behind_fi
 17,แนวหน้า,naewna.com,1,1,5,71
 18,News1Live,news1live.com,1,1,2,193
 19,โพสต์ทูเดย์,posttoday.com,0,4,4,13
-20,มติชน,matichon.co.th,0,3,8,26
+20,มติชน,matichon.co.th,0,2,8,26
 21,PPTV,pptvhd36.com,0,2,2,1127
 22,autoinfo.co.th,autoinfo.co.th,0,1,1,32
 23,มุมข่าว,mumkhao.com,0,1,4,42
-24,ไทยรัฐ,thairath.co.th,0,1,9,78
-25,เดลินิวส์,dailynews.co.th,0,1,3,438
-26,kapook.com,money.kapook.com,0,1,1,496
-27,Thaipost.net,thaipost.net,0,1,2,586
-28,SondhiX,sondhitalk.com,0,1,2,1623
-29,อมรินทร์ทีวี,amarintv.com,0,0,2,40
-30,คมชัดลึก,komchadluek.net,0,0,2,63
+24,เดลินิวส์,dailynews.co.th,0,1,3,438
+25,kapook.com,money.kapook.com,0,1,1,496
+26,Thaipost.net,thaipost.net,0,1,2,586
+27,SondhiX,sondhitalk.com,0,1,2,1623
+28,อมรินทร์ทีวี,amarintv.com,0,0,2,40
+29,คมชัดลึก,komchadluek.net,0,0,2,63
+30,The Bangkok Insight,thebangkokinsight.com,0,0,9,65
 31,จส.100,js100.com,0,0,8,66
-32,The Bangkok Insight,thebangkokinsight.com,0,0,8,71
+32,ไทยรัฐ,thairath.co.th,0,0,9,78
 33,ข่าวหุ้น,kaohoon.com,0,0,5,85
-34,สวพ.FM91,fm91bkk.com,0,0,4,102
-35,สยามรัฐ,siamrath.co.th,0,0,7,133
-36,ข่าวสด,khaosod.co.th,0,0,5,312
+34,สวพ.FM91,fm91bkk.com,0,0,5,105
+35,ข่าวสด,khaosod.co.th,0,0,6,168
+36,สยามรัฐ,siamrath.co.th,0,0,8,258
 37,เนชั่นทีวี,nationtv.tv,0,0,1,515
 38,AEC10NEWS,aec10news.com,0,0,4,710
-39,อินโฟเควสท์,infoquest.co.th,0,0,3,824
-40,efinanceThai,efinancethai.com,0,0,3,847
-41,efin.finance,efin.finance,0,0,2,902
-42,Autotirechecking,autotirechecking.com,0,0,5,905
-43,Thaiger,thethaiger.com,0,0,2,1112
-44,Workpoint TV,workpointtv.com,0,0,2,1129
-45,siamturakij.com,siamturakij.com,0,0,1,1144
-46,THE BETTER,thebetter.co.th,0,0,5,1228
+39,TNN,tnnthailand.com,0,0,2,722
+40,อินโฟเควสท์,infoquest.co.th,0,0,3,824
+41,efinanceThai,efinancethai.com,0,0,4,852
+42,efin.finance,efin.finance,0,0,2,902
+43,Autotirechecking,autotirechecking.com,0,0,5,905
+44,Thaiger,thethaiger.com,0,0,2,1112
+45,Workpoint TV,workpointtv.com,0,0,2,1129
+46,siamturakij.com,siamturakij.com,0,0,1,1144
 47,SiamCar,siamcar.com,0,0,3,1228
-48,TNN,tnnthailand.com,0,0,1,1303
-49,ThaiPR.NET,thaipr.net,0,0,1,2061
-50,The Cloud,readthecloud.co,0,0,2,2235
-51,BiztalkNEWS,biztalknews.com,0,0,1,3136
-52,Energy News Center,energynewscenter.com,0,0,1,3175
+48,THE BETTER,thebetter.co.th,0,0,6,1244
+49,Energy News Center,energynewscenter.com,0,0,2,1624
+50,The Cloud,readthecloud.co,0,0,3,1709
+51,ThaiPR.NET,thaipr.net,0,0,1,2061
+52,BiztalkNEWS,biztalknews.com,0,0,1,3136
