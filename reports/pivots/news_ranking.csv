@@ -4,21 +4,21 @@ rank,site,domain,times_first,times_top3,events_reported,median_minutes_behind_fi
 3,ฐานเศรษฐกิจ,thansettakij.com,2,4,10,41
 4,Sanook,sanook.com,2,3,10,91
 5,News.in.th,news.in.th,1,4,5,342
-6,กรุงเทพธุรกิจ,bangkokbiznews.com,1,3,8,110
-7,Unisba Media,media.unisba.ac.id,1,3,3,137
-8,ช่อง 7,ch7.com,1,3,6,591
-9,TOP NEWS,topnews.co.th,1,2,4,152
-10,Car2Day,car2day.com,1,1,1,0
-11,Share2Trade,share2trade.com,1,1,1,0
-12,TNews,tnews.co.th,1,1,1,0
-13,spacebar.th,spacebar.th,1,1,1,0
-14,thestandard.co,thestandard.co,1,1,1,0
-15,ช่อง 3,ch3plus.com,1,1,4,36
-16,สยามนิวส์,siamnews.com,1,1,5,38
-17,แนวหน้า,naewna.com,1,1,5,71
-18,News1Live,news1live.com,1,1,2,193
-19,โพสต์ทูเดย์,posttoday.com,0,4,4,13
-20,มติชน,matichon.co.th,0,2,8,26
+6,มติชน,matichon.co.th,1,3,9,26
+7,กรุงเทพธุรกิจ,bangkokbiznews.com,1,3,8,110
+8,Unisba Media,media.unisba.ac.id,1,3,3,137
+9,ช่อง 7,ch7.com,1,3,6,591
+10,TOP NEWS,topnews.co.th,1,2,4,152
+11,สยามนิวส์,siamnews.com,1,2,6,188
+12,Car2Day,car2day.com,1,1,1,0
+13,Share2Trade,share2trade.com,1,1,1,0
+14,TNews,tnews.co.th,1,1,1,0
+15,spacebar.th,spacebar.th,1,1,1,0
+16,thestandard.co,thestandard.co,1,1,1,0
+17,ช่อง 3,ch3plus.com,1,1,4,36
+18,แนวหน้า,naewna.com,1,1,5,71
+19,News1Live,news1live.com,1,1,2,193
+20,โพสต์ทูเดย์,posttoday.com,0,4,4,13
 21,PPTV,pptvhd36.com,0,2,2,1127
 22,autoinfo.co.th,autoinfo.co.th,0,1,1,32
 23,มุมข่าว,mumkhao.com,0,1,4,42
@@ -31,14 +31,14 @@ rank,site,domain,times_first,times_top3,events_reported,median_minutes_behind_fi
 30,The Bangkok Insight,thebangkokinsight.com,0,0,9,65
 31,จส.100,js100.com,0,0,8,66
 32,ไทยรัฐ,thairath.co.th,0,0,9,78
-33,ข่าวหุ้น,kaohoon.com,0,0,5,85
+33,ข่าวหุ้น,kaohoon.com,0,0,6,78
 34,สวพ.FM91,fm91bkk.com,0,0,5,105
 35,ข่าวสด,khaosod.co.th,0,0,6,168
 36,สยามรัฐ,siamrath.co.th,0,0,8,258
 37,เนชั่นทีวี,nationtv.tv,0,0,1,515
 38,AEC10NEWS,aec10news.com,0,0,4,710
 39,TNN,tnnthailand.com,0,0,2,722
-40,อินโฟเควสท์,infoquest.co.th,0,0,3,824
+40,อินโฟเควสท์,infoquest.co.th,0,0,4,828
 41,efinanceThai,efinancethai.com,0,0,4,852
 42,efin.finance,efin.finance,0,0,2,902
 43,Autotirechecking,autotirechecking.com,0,0,5,905
