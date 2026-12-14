@@ -10,7 +10,7 @@ rank,site,domain,times_first,times_top3,events_reported,median_minutes_behind_fi
 9,Unisba Media,media.unisba.ac.id,1,3,3,137
 10,ช่อง 7,ch7.com,1,3,6,591
 11,TOP NEWS,topnews.co.th,1,2,4,152
-12,สยามนิวส์,siamnews.com,1,2,6,188
+12,สยามนิวส์,siamnews.com,1,2,7,338
 13,Car2Day,car2day.com,1,1,1,0
 14,Howl.Link,t.co,1,1,1,0
 15,Share2Trade,share2trade.com,1,1,1,0
@@ -39,7 +39,7 @@ rank,site,domain,times_first,times_top3,events_reported,median_minutes_behind_fi
 38,เนชั่นทีวี,nationtv.tv,0,0,1,515
 39,AEC10NEWS,aec10news.com,0,0,4,710
 40,TNN,tnnthailand.com,0,0,2,722
-41,อินโฟเควสท์,infoquest.co.th,0,0,4,828
+41,อินโฟเควสท์,infoquest.co.th,0,0,5,824
 42,efinanceThai,efinancethai.com,0,0,4,852
 43,efin.finance,efin.finance,0,0,2,902
 44,Autotirechecking,autotirechecking.com,0,0,5,905
