@@ -1,10 +1,10 @@
 rank,site,domain,times_first,times_top3,events_reported,median_minutes_behind_first
 1,ผู้จัดการออนไลน์,mgronline.com,4,8,10,10
-2,Thai PBS,thaipbs.or.th,2,7,9,3
-3,ฐานเศรษฐกิจ,thansettakij.com,2,5,11,23
-4,Sanook,sanook.com,2,4,11,73
-5,ช่อง 7,ch7.com,2,4,7,464
-6,kapook.com,women.kapook.com,2,2,2,0
+2,kapook.com,women.kapook.com,3,3,3,0
+3,Thai PBS,thaipbs.or.th,2,7,9,3
+4,ฐานเศรษฐกิจ,thansettakij.com,2,5,11,23
+5,Sanook,sanook.com,2,4,11,73
+6,ช่อง 7,ch7.com,2,4,7,464
 7,ช่อง 3,ch3plus.com,2,2,5,24
 8,โพสต์ทูเดย์,posttoday.com,1,5,5,10
 9,News.in.th,news.in.th,1,4,5,342
